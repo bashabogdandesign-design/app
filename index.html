@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чек-лист кампании</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Чек-лист контроля кампании</h1>
+            <button id="newCampaignBtn" class="new-campaign-btn">Новая кампания</button>
+        </header>
+
+        <div class="checklist">
+            <div class="checklist-item">
+                <input type="checkbox" id="check1" class="checkbox">
+                <label for="check1">
+                    <span class="checkmark"></span>
+                    <span class="text">Копирайт на баннерах проверить на грамматику и правописание через чат-GPT</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check2" class="checkbox">
+                <label for="check2">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить текст для рекламы</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check3" class="checkbox">
+                <label for="check3">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить текста в воронке</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check4" class="checkbox">
+                <label for="check4">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить даташитс и импрессум клиента</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check5" class="checkbox">
+                <label for="check5">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить фавикон и текста при поделиться</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check6" class="checkbox">
+                <label for="check6">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить письмо в Zapier</span>
+                </label>
+            </div>
+
+            <div class="checklist-item">
+                <input type="checkbox" id="check7" class="checkbox">
+                <label for="check7">
+                    <span class="checkmark"></span>
+                    <span class="text">Проверить пришел ли лид в HOC</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <div class="progress-text">
+                Выполнено: <span id="completedCount">0</span> из <span id="totalCount">7</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
